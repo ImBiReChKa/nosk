@@ -1,0 +1,34 @@
+/* Tablet 768: дизайн-ширина 340 → модули по 2 в ряд */
+@media (max-width:1199px){
+  :root{font-size:calc(100vw / 340)}
+  .grid{grid-template-columns:repeat(6,1fr);
+    grid-template-areas:"dial dial dial dial count count" "dial dial dial dial pairs pairs" "vib vib vib rad rad rad" "temp temp temp timer timer timer" "prog prog prog tun tun tun" "log log log log log log";
+    grid-template-rows:92rem 92rem 80rem 84rem 84rem 48rem}
+  .intro{grid-template-columns:1fr 70rem;grid-template-areas:"title bottle" "status status"}
+  .intro__title{grid-area:title}.bottle{grid-area:bottle}.status{grid-area:status;display:flex;gap:12rem;justify-content:space-between}
+  .status li{flex:1}
+  .chart__col{flex-basis:18rem}
+  .dither--tr{width:70rem}
+}
+/* Mobile 375: дизайн-ширина 260 → одна колонка, барабан на всю ширину */
+@media (max-width:599px){
+  :root{font-size:calc(100vw / 260)}
+  .poster{padding:6rem}.poster::before{inset:6rem}
+  .titlebar{gap:6rem}.titlebar__status{display:none}
+  .drum{grid-template-columns:14rem 1fr;height:200rem}.vticker{display:none}
+  .drum .corner--tl,.drum .corner--bl{left:4rem}.drum .corner--tr,.drum .corner--br{right:4rem}
+  .drum__temp{right:10rem;bottom:8rem}
+  .dither--bl{bottom:44rem;width:46rem;height:36rem}
+  .band,.intro,.grid,.chart,.cta,.footer{margin-inline:8rem}
+  .intro{grid-template-columns:1fr 56rem}.bottle{width:56rem}h1{font-size:22rem}
+  .status{flex-direction:column;gap:0}
+  .grid{grid-template-columns:repeat(2,1fr);
+    grid-template-areas:"dial dial" "count pairs" "vib vib" "rad temp" "timer prog" "tun tun" "log log";
+    grid-template-rows:190rem 92rem 80rem 84rem 84rem 70rem 48rem}
+  .log{font-size:5.5rem}
+  .chart__col{flex-basis:14rem}.chart__m{font-size:3.4rem}
+  .cta{font-size:8rem;height:34rem}
+  .footer__ticker{width:calc(100% - 60rem)}.barcode{width:120rem}
+  .footer__credits{width:calc(100% - 60rem);flex-wrap:wrap;gap:3rem 8rem;font-size:7rem}.footer__school{margin-left:0;flex-basis:100%;font-size:4.5rem}.footer{height:100rem}
+  .stairs{grid-template:repeat(5,10rem)/repeat(5,10rem);right:-8rem}
+}
