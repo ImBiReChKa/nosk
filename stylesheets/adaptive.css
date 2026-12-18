@@ -117,7 +117,7 @@
     left: 7rem;
   }
   .water {
-    margin-left: 2rem;
+    margin-left: 8rem;
   }
   .intro,
   .grid,
@@ -178,10 +178,11 @@
   }
   .footer {
     height: 64rem;
+    overflow: hidden;
   }
   .footer__ticker {
-    width: calc(100% + 12rem);
-    margin-left: -6rem;
+    width: 100%;
+    margin-left: 0;
   }
   .barcode {
     display: none;
@@ -193,8 +194,8 @@
     font-size: 7rem;
   }
   .stairs {
-    grid-template: repeat(5, 10rem) / repeat(5, 10rem);
-    right: -6rem;
+    grid-template: repeat(5, 8rem) / repeat(5, 8rem);
+    right: 0;
     bottom: 2rem;
   }
 }
